@@ -251,7 +251,7 @@
       margin-top: 4px;
     }
 
-    /* MARQUEE TICKER */
+    /* INFINITE MARQUEE TICKER CORRETTO */
     .marquee {
       width: 100%;
       overflow: hidden;
@@ -265,6 +265,7 @@
       padding: 9px 0;
       margin: 26px 0;
       white-space: nowrap;
+      display: flex;
       border-top: 1px solid rgba(0,0,0,0.2);
       border-bottom: 1px solid rgba(0,0,0,0.2);
     }
@@ -275,8 +276,14 @@
     }
 
     .marquee-track {
-      display: inline-block;
-      animation: scrollLeft 18s linear infinite;
+      display: flex;
+      gap: 20px;
+      width: max-content;
+      animation: scrollLeft 15s linear infinite;
+    }
+
+    .marquee-track span {
+      flex-shrink: 0;
     }
 
     @keyframes scrollLeft {
@@ -737,11 +744,11 @@
     </section>
   </main>
 
-  <!-- MARQUEE 1 -->
+  <!-- MARQUEE 1 (SCORRIMENTO FLUIDO INFINITO) -->
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
-      SPEDIZIONE -30% &nbsp;•&nbsp; PRODOTTI +8% &nbsp;•&nbsp; SPREADSHEET 1:1 &nbsp;•&nbsp; CODICE 06F3CD &nbsp;•&nbsp; BEST FINDS VERIFICATI &nbsp;•&nbsp;
-      SPEDIZIONE -30% &nbsp;•&nbsp; PRODOTTI +8% &nbsp;•&nbsp; SPREADSHEET 1:1 &nbsp;•&nbsp; CODICE 06F3CD &nbsp;•&nbsp; BEST FINDS VERIFICATI &nbsp;•&nbsp;
+      <span>SPEDIZIONE -30% &nbsp;•&nbsp; PRODOTTI +8% &nbsp;•&nbsp; SPREADSHEET 1:1 &nbsp;•&nbsp; CODICE 06F3CD &nbsp;•&nbsp; BEST FINDS VERIFICATI &nbsp;•&nbsp;</span>
+      <span>SPEDIZIONE -30% &nbsp;•&nbsp; PRODOTTI +8% &nbsp;•&nbsp; SPREADSHEET 1:1 &nbsp;•&nbsp; CODICE 06F3CD &nbsp;•&nbsp; BEST FINDS VERIFICATI &nbsp;•&nbsp;</span>
     </div>
   </div>
 
@@ -849,11 +856,11 @@
 
   </div>
 
-  <!-- MARQUEE 2 -->
+  <!-- MARQUEE 2 (SCORRIMENTO FLUIDO INFINITO) -->
   <div class="marquee green" aria-hidden="true">
     <div class="marquee-track">
-      CONTATTO SU DISCORD • NUOVI FINDS SU TIKTOK • CODICE RIZZITGO: 06F3CD • SPREADSHEET 1:1 AGGIORNATO &nbsp;•&nbsp;
-      CONTATTO SU DISCORD • NUOVI FINDS SU TIKTOK • CODICE RIZZITGO: 06F3CD • SPREADSHEET 1:1 AGGIORNATO &nbsp;•&nbsp;
+      <span>CONTATTO SU DISCORD • NUOVI FINDS SU TIKTOK • CODICE RIZZITGO: 06F3CD • SPREADSHEET 1:1 AGGIORNATO &nbsp;•&nbsp;</span>
+      <span>CONTATTO SU DISCORD • NUOVI FINDS SU TIKTOK • CODICE RIZZITGO: 06F3CD • SPREADSHEET 1:1 AGGIORNATO &nbsp;•&nbsp;</span>
     </div>
   </div>
 
